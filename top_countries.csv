@@ -1,0 +1,31 @@
+product,position,country,value_usd_mn,share_pct
+Cotton yarn,1,BANGLADESH PR,1393.95,43.3
+Cotton yarn,2,CHINA P RP,457.32,14.2
+Cotton yarn,3,EGYPT A RP,236.14,7.3
+Cotton yarn,4,PERU,155.45,4.8
+Cotton yarn,5,VIETNAM SOC REP,123.36,3.8
+Cotton yarn,6,PORTUGAL,116.03,3.6
+Cotton yarn,7,KOREA RP,76.05,2.4
+Cotton yarn,8,COLOMBIA,64.9,2.0
+Cotton yarn,9,SRI LANKA DSR,63.26,2.0
+Cotton yarn,10,ITALY,47.93,1.5
+Iron/steel castings,1,U S A,359.29,28.7
+Iron/steel castings,2,GERMANY,116.69,9.3
+Iron/steel castings,3,ITALY,93.85,7.5
+Iron/steel castings,4,U K,69.34,5.5
+Iron/steel castings,5,CANADA,49.45,4.0
+Iron/steel castings,6,U ARAB EMTS,43.62,3.5
+Iron/steel castings,7,SPAIN,42.37,3.4
+Iron/steel castings,8,GHANA,33.85,2.7
+Iron/steel castings,9,BELGIUM,29.5,2.4
+Iron/steel castings,10,NETHERLAND,27.01,2.2
+Pumps,1,U S A,414.49,25.8
+Pumps,2,GERMANY,98.15,6.1
+Pumps,3,U ARAB EMTS,92.6,5.8
+Pumps,4,SAUDI ARAB,58.79,3.7
+Pumps,5,ITALY,57.69,3.6
+Pumps,6,CHINA P RP,56.36,3.5
+Pumps,7,U K,49.05,3.1
+Pumps,8,BRAZIL,29.68,1.8
+Pumps,9,THAILAND,29.6,1.8
+Pumps,10,AUSTRALIA,27.38,1.7

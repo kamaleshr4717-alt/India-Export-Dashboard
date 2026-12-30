@@ -1,0 +1,19 @@
+product,year,total_usd_mn,growth_pct
+Cotton yarn,2020-2021,2708.62,
+Cotton yarn,2021-2022,5209.16,92.3
+Cotton yarn,2022-2023,2559.92,-50.9
+Cotton yarn,2023-2024,3576.36,39.7
+Cotton yarn,2024-2025,3354.69,-6.2
+Cotton yarn,2025-2026,3217.78,-4.1
+Iron/steel castings,2020-2021,1042.07,
+Iron/steel castings,2021-2022,1305.24,25.3
+Iron/steel castings,2022-2023,1353.24,3.7
+Iron/steel castings,2023-2024,1248.97,-7.7
+Iron/steel castings,2024-2025,1210.92,-3.0
+Iron/steel castings,2025-2026,1249.84,3.2
+Pumps,2020-2021,865.08,
+Pumps,2021-2022,1206.85,39.5
+Pumps,2022-2023,1296.05,7.4
+Pumps,2023-2024,1345.56,3.8
+Pumps,2024-2025,1525.03,13.3
+Pumps,2025-2026,1604.78,5.2
